@@ -1,0 +1,14 @@
+C:\Users\helio\Desktop\dotnet-dio\bin\Debug\net9.0\dotnet-dio.exe
+C:\Users\helio\Desktop\dotnet-dio\bin\Debug\net9.0\dotnet-dio.deps.json
+C:\Users\helio\Desktop\dotnet-dio\bin\Debug\net9.0\dotnet-dio.runtimeconfig.json
+C:\Users\helio\Desktop\dotnet-dio\bin\Debug\net9.0\dotnet-dio.dll
+C:\Users\helio\Desktop\dotnet-dio\bin\Debug\net9.0\dotnet-dio.pdb
+C:\Users\helio\Desktop\dotnet-dio\obj\Debug\net9.0\dotnet-dio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\helio\Desktop\dotnet-dio\obj\Debug\net9.0\dotnet-dio.AssemblyInfoInputs.cache
+C:\Users\helio\Desktop\dotnet-dio\obj\Debug\net9.0\dotnet-dio.AssemblyInfo.cs
+C:\Users\helio\Desktop\dotnet-dio\obj\Debug\net9.0\dotnet-dio.csproj.CoreCompileInputs.cache
+C:\Users\helio\Desktop\dotnet-dio\obj\Debug\net9.0\dotnet-dio.dll
+C:\Users\helio\Desktop\dotnet-dio\obj\Debug\net9.0\refint\dotnet-dio.dll
+C:\Users\helio\Desktop\dotnet-dio\obj\Debug\net9.0\dotnet-dio.pdb
+C:\Users\helio\Desktop\dotnet-dio\obj\Debug\net9.0\dotnet-dio.genruntimeconfig.cache
+C:\Users\helio\Desktop\dotnet-dio\obj\Debug\net9.0\ref\dotnet-dio.dll
